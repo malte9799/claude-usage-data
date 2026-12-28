@@ -1,6 +1,6 @@
 # Claude Code usage before and after the holiday limit reset
 
-Anonymous token counts from my own Claude Code transcripts, Dec 14–27, 2026. Times are Europe/Berlin. Plan in the week of Dec 21: Max 5x.
+Anonymous token counts from my own Claude Code transcripts, Dec 14–27, 2026. Times are Europe/Berlin. Plan in the week of Dec 21: Max 5x. Everything ran at medium effort.
 
 I used the one-time holiday limit reset on Wed Dec 23 at 19:00, at about 99% of my weekly limit. I hit the weekly limit again on Fri Dec 25 at 13:04.
 
